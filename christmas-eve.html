@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angelus Temple Band - Christmas Eve, Thursday, Dec 24</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Angelus Temple">
+<meta property="og:title" content="Angelus Temple Band - Christmas Eve, Thursday, Dec 24">
+<meta property="og:description" content="Band Call 2:00 PM PT · Vocal Call 2:15 PM PT · Service 5:00 PM PT · Joy To The World (F#), Hark The Herald Angels Sing (F#), O Holy Night (AT Arrangement 2025) (F#), Silent Night (G)">
+<meta property="og:image" content="https://danielbyrnemusic.github.io/at-band-sheet/christmas-eve-og.png">
+<meta property="og:image:secure_url" content="https://danielbyrnemusic.github.io/at-band-sheet/christmas-eve-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:url" content="https://danielbyrnemusic.github.io/at-band-sheet/christmas-eve.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Angelus Temple Band - Christmas Eve, Thursday, Dec 24">
+<meta name="twitter:description" content="Band Call 2:00 PM PT · Vocal Call 2:15 PM PT · Service 5:00 PM PT · Joy To The World (F#), Hark The Herald Angels Sing (F#), O Holy Night (AT Arrangement 2025) (F#), Silent Night (G)">
+<meta name="twitter:image" content="https://danielbyrnemusic.github.io/at-band-sheet/christmas-eve-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --bg: #070708;
+  --page: #0c0c0e;
+  --card: #161618;
+  --card-2: #1c1c1f;
+  --line: rgba(255,255,255,0.08);
+  --line-strong: rgba(255,255,255,0.14);
+  --text: #f5f2ea;
+  --text-dim: #c6c1b6;
+  --text-mute: #9a958a;
+  --gold: #e8c57a;
+  --gold-dim: rgba(232,197,122,0.16);
+  --gold-line: rgba(232,197,122,0.35);
+  --blue: #7ab3ff;
+  --blue-bg: rgba(80,150,255,0.16);
+  --blue-line: rgba(80,150,255,0.32);
+  --violet: #c9b0ff;
+  --violet-bg: rgba(160,120,255,0.16);
+  --violet-line: rgba(160,120,255,0.32);
+  --safe: env(safe-area-inset-bottom, 0px);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  background: #050505;
+  color: var(--text);
+  font-family: Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body { min-height: 100vh; display: flex; justify-content: center; padding: 0 0 calc(2.5rem + var(--safe)); }
+.page { max-width: 430px; width: 100%; background: var(--page); overflow: hidden; }
+@media (min-width: 480px) {
+  body { padding: 1.5rem 0 3rem; }
+  .page { border-radius: 20px; box-shadow: 0 0 0 1px rgba(255,255,255,0.06), 0 24px 60px rgba(0,0,0,0.7); }
+}
+.hero { position: relative; isolation: isolate; }
+.hero-bg {
+  background: #000 url('https://storage1.snappages.site/B68JRB/assets/images/10500892_1080x694_2500.png') center 28%/cover no-repeat;
+  padding: 2.4rem 1.25rem 1.25rem;
+}
+.hero-bg::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.55) 48%, rgba(12,12,14,0.97) 100%);
+  z-index: 0;
+}
+.hero-inner { position: relative; z-index: 1; }
+.logo-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.6rem; }
+.logo-row img { height: 15px; filter: brightness(0) invert(1); opacity: 0.8; }
+.dow { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+h1 { font-size: 36px; font-weight: 800; letter-spacing: -1.2px; line-height: 1; margin: 0.35rem 0 1.15rem; }
+.schedule { display: flex; align-items: stretch; gap: 0; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 0.9rem; }
+.sched-item { flex: 1; display: flex; flex-direction: column; gap: 3px; padding-right: 0.7rem; }
+.sched-item + .sched-item { border-left: 1px solid rgba(255,255,255,0.14); padding-left: 0.75rem; }
+.sched-label { font-size: 9px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(245,242,234,0.7); }
+.sched-value { font-size: 16px; font-weight: 700; letter-spacing: -0.3px; }
+.where { margin-top: 0.85rem; font-size: 13px; color: rgba(245,242,234,0.72); font-weight: 500; }
+.section { padding: 1.15rem 1rem 0; }
+.section-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--text-mute); padding: 0 0.15rem 0.55rem;
+}
+.card { background: var(--card); border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+.roster-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.roster-grid.single { grid-template-columns: 1fr; }
+.roster-title { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); padding: 0.85rem 0.95rem 0.35rem; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 0.48rem 0.95rem; border-top: 1px solid var(--line); }
+.row:nth-child(2) { border-top: none; }
+.role { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-mute); }
+.name { font-size: 13.5px; font-weight: 600; color: var(--text); text-align: right; }
+.row.md .role, .row.md .name { color: var(--text); font-weight: 700; }
+.tbd { font-size: 13px; color: var(--text-mute); padding: 0.7rem 0.95rem 1rem; }
+.song { padding: 1rem 1rem 1.05rem; border-top: 1px solid var(--line); }
+.song:first-of-type { border-top: none; }
+.song-top { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 0.45rem; }
+.song-num {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(255,255,255,0.08); color: var(--text-dim);
+  font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px; font-variant-numeric: tabular-nums;
+}
+.song-title { flex: 1; font-size: 18px; font-weight: 700; letter-spacing: -0.4px; line-height: 1.2; }
+.meta-badges { display: flex; flex-shrink: 0; gap: 5px; margin-top: 1px; }
+.badge {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 4px 8px; border-radius: 7px; background: var(--gold-dim);
+  color: var(--gold); border: 1px solid var(--gold-line); white-space: nowrap;
+}
+.badge.bpm { background: rgba(255,255,255,0.06); color: var(--text-dim); border-color: var(--line-strong); font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 0.7rem 30px; }
+.chip {
+  font-size: 11.5px; font-weight: 600; color: var(--text);
+  background: var(--card-2); border: 1px solid var(--line-strong);
+  border-radius: 999px; padding: 4px 9px; line-height: 1.2;
+}
+.chip span { color: var(--text-mute); font-weight: 600; padding-right: 4px; text-transform: uppercase; font-size: 9.5px; letter-spacing: 0.06em; }
+.chip.lead { background: var(--gold-dim); border-color: var(--gold-line); }
+.chip.lead span { color: var(--gold); }
+.note {
+  margin: 0 0 0.7rem 30px;
+  font-size: 12.5px; font-weight: 500; color: var(--text);
+  background: rgba(232,197,122,0.08); border-left: 2px solid var(--gold);
+  padding: 0.45rem 0.7rem; border-radius: 0 8px 8px 0; line-height: 1.4;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 6px; padding-left: 30px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 12px; font-weight: 650; text-decoration: none;
+  border-radius: 999px; padding: 6px 12px; border: 1px solid transparent;
+}
+.btn.chart { color: var(--blue); background: var(--blue-bg); border-color: var(--blue-line); }
+.btn.guide { color: var(--violet); background: var(--violet-bg); border-color: var(--violet-line); }
+.btn.ref { color: var(--text-dim); background: rgba(255,255,255,0.05); border-color: var(--line-strong); }
+.btn.off { opacity: 0.38; pointer-events: none; }
+.refs { margin: 0.35rem 0 0 30px; border-top: 1px solid var(--line); }
+.refs summary {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; list-style: none; cursor: pointer;
+  font-size: 11px; font-weight: 650; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--text-mute);
+  padding: 8px 0 2px; user-select: none; -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.refs summary::-webkit-details-marker { display: none; }
+.refs summary::marker { content: ""; display: none; }
+.refs .chev {
+  display: inline-block; width: 6px; height: 6px; flex-shrink: 0;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); margin-top: -3px; opacity: 0.75;
+}
+.refs[open] .chev { transform: rotate(225deg); margin-top: 2px; }
+.yt-grid {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px; margin: 6px 0 2px;
+}
+.yt-chip {
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 650; text-decoration: none; text-align: center;
+  border-radius: 999px; padding: 6px 8px; line-height: 1.2;
+  color: var(--text-dim);
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--line-strong);
+}
+.split { display: flex; gap: 0.6rem; }
+.split .card { flex: 1; min-width: 0; padding: 0.95rem 1rem 1.05rem; }
+.kicker { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mute); margin-bottom: 0.45rem; }
+.code { font-size: 26px; font-weight: 800; letter-spacing: 0.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.sub { font-size: 12.5px; color: var(--text-dim); line-height: 1.5; margin-top: 0.55rem; }
+.maps { display: inline-flex; align-items: center; gap: 5px; margin-top: 0.7rem; font-size: 13px; font-weight: 650; color: var(--blue); text-decoration: none; }
+.wifi-row { margin-bottom: 0.55rem; }
+.wifi-row:last-child { margin-bottom: 0; }
+.wifi-val { font-size: 15px; font-weight: 700; margin-top: 2px; word-break: break-word; }
+.app { padding: 0.95rem 1rem 1.1rem; }
+.app p { font-size: 13.5px; color: var(--text-dim); line-height: 1.55; margin-bottom: 0.75rem; }
+.app p strong { color: var(--text); font-weight: 700; }
+.app-links { display: flex; gap: 8px; }
+.app-links a {
+  font-size: 12px; font-weight: 650; color: var(--text); text-decoration: none;
+  background: rgba(255,255,255,0.08); border: 1px solid var(--line-strong);
+  border-radius: 999px; padding: 6px 14px;
+}
+.footer {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 1.6rem 1rem 0.4rem; text-align: center;
+  font-size: 11px; color: var(--text-mute);
+}
+.footer img { height: 11px; opacity: 0.35; filter: brightness(0) invert(1); }
+@media print {
+  body { background: #fff !important; color: #111 !important; padding: 0 !important; }
+  .page { max-width: none; box-shadow: none; border-radius: 0; background: #fff; }
+  .hero-bg { background: #f3f1ea !important; padding: 1rem 0.5rem 0.8rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hero-bg::after { display: none; }
+  h1, .sched-value, .name, .song-title, .code, .wifi-val, .chip, .note, .btn, p, .sub, .where, .role, .section-label, .kicker, .dow, .footer { color: #111 !important; }
+  .dow, .badge, .chip.lead span, .roster-title { color: #7a5a12 !important; }
+  .card, .song, .chip, .badge, .btn { border-color: #ddd !important; background: #fff !important; }
+  .note { background: #f7f1e1 !important; }
+  .app-links, .btn.ref, .refs { display: none; }
+  .hero-bg img, .logo-row img { filter: none !important; opacity: 1 !important; }
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <div class="hero-bg">
+      <div class="hero-inner">
+        <div class="logo-row">
+          <img src="https://storage1.snappages.site/B68JRB/assets/images/9818485_900x150_500.png" alt="Angelus Temple">
+          <div class="dow">Christmas Eve · Thursday</div>
+        </div>
+        <h1>December 24</h1>
+        <div class="schedule">
+          <div class="sched-item"><span class="sched-label">Band Call</span><span class="sched-value">2:00 PM</span></div><div class="sched-item"><span class="sched-label">Vocal Call</span><span class="sched-value">2:15 PM</span></div><div class="sched-item"><span class="sched-label">Service</span><span class="sched-value">5:00 PM</span></div>
+        </div>
+        <div class="where">Main Sanctuary · 1100 Glendale Blvd, Los Angeles, CA 90026</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">This week's team</div>
+    <div class="roster-grid">
+      <div class="card">
+        <div class="roster-title">Band</div>
+        <div class="row md"><span class="role">MD</span><span class="name">Aaron Mastin</span></div><div class="row"><span class="role">Drums</span><span class="name">Garrit Tillman</span></div><div class="row"><span class="role">Bass</span><span class="name">Alex Kyhn</span></div><div class="row"><span class="role">Guitar</span><span class="name">Gio León</span></div><div class="row"><span class="role">Keys</span><span class="name">Aaron Mastin</span></div><div class="row"><span class="role">Violinist</span><span class="name">Inna Karsheva-Tillman</span></div>
+      </div>
+      
+      <div class="card">
+        <div class="roster-title">Vocals</div>
+        <div class="row md"><span class="role">Lead</span><span class="name">Viviana Morales-Perez</span></div><div class="row"><span class="role">Alto</span><span class="name">Amy Saravia</span></div><div class="row"><span class="role">Alto</span><span class="name">Hannah Snapp</span></div><div class="row"><span class="role">Tenor</span><span class="name">Tom Carballo</span></div><div class="row"><span class="role">Melody</span><span class="name">Gio León</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Setlist</div>
+    <div class="card">
+      
+      <div class="song">
+        <div class="song-top">
+          <div class="song-num">1</div>
+          <div class="song-title">Joy To The World</div>
+          <div class="meta-badges"><span class="badge">F#</span><span class="badge bpm">150</span></div>
+        </div>
+        <div class="chips"><div class="chip lead"><span>Lead</span>Vivi</div><div class="chip"><span>Soprano</span>Hannah</div><div class="chip"><span>Alto</span>Amy</div><div class="chip"><span>Tenor</span>Tom</div><div class="chip"><span>Melody</span>Gio</div></div>
+        
+        <div class="actions">
+          <a class="btn chart" href="https://services.planningcenteronline.com/attachments/250257375" target="_blank" rel="noopener">Nash Chart</a>
+          <a class="btn guide" href="https://services.planningcenteronline.com/attachments/246692715" target="_blank" rel="noopener">Guide</a>
+        </div>
+        <details class="refs"><summary>References <span class="chev" aria-hidden="true"></span></summary><div class="yt-grid"><a class="yt-chip" href="https://www.youtube.com/results?search_query=Joy%20To%20The%20World%20George%20Frederic%20Handel%20and%20Isaac%20Watts%20worship" target="_blank" rel="noopener">Full</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Joy%20To%20The%20World%20George%20Frederic%20Handel%20and%20Isaac%20Watts%20drum%20cover" target="_blank" rel="noopener">Drums</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Joy%20To%20The%20World%20George%20Frederic%20Handel%20and%20Isaac%20Watts%20keys%20piano%20cover" target="_blank" rel="noopener">Keys</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Joy%20To%20The%20World%20George%20Frederic%20Handel%20and%20Isaac%20Watts%20bass%20cover" target="_blank" rel="noopener">Bass</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Joy%20To%20The%20World%20George%20Frederic%20Handel%20and%20Isaac%20Watts%20guitar%20cover" target="_blank" rel="noopener">Guitar</a></div></details>
+      </div>
+      <div class="song">
+        <div class="song-top">
+          <div class="song-num">2</div>
+          <div class="song-title">Hark The Herald Angels Sing</div>
+          <div class="meta-badges"><span class="badge">F#</span><span class="badge bpm">90</span></div>
+        </div>
+        <div class="chips"><div class="chip lead"><span>Lead</span>Gio</div><div class="chip"><span>Soprano</span>Hannah</div><div class="chip"><span>Alto</span>Vivi</div><div class="chip"><span>Tenor</span>Tom</div></div>
+        <div class="note">Melody (octave) - Amy</div>
+        <div class="actions">
+          <a class="btn chart" href="https://services.planningcenteronline.com/attachments/250257376" target="_blank" rel="noopener">Nash Chart</a>
+          <a class="btn guide" href="https://services.planningcenteronline.com/attachments/246695060" target="_blank" rel="noopener">Guide</a>
+        </div>
+        <details class="refs"><summary>References <span class="chev" aria-hidden="true"></span></summary><div class="yt-grid"><a class="yt-chip" href="https://www.youtube.com/results?search_query=Hark%20The%20Herald%20Angels%20Sing%20Felix%20Mendelssohn%20and%20Charles%20Wesley%20worship" target="_blank" rel="noopener">Full</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Hark%20The%20Herald%20Angels%20Sing%20Felix%20Mendelssohn%20and%20Charles%20Wesley%20drum%20cover" target="_blank" rel="noopener">Drums</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Hark%20The%20Herald%20Angels%20Sing%20Felix%20Mendelssohn%20and%20Charles%20Wesley%20keys%20piano%20cover" target="_blank" rel="noopener">Keys</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Hark%20The%20Herald%20Angels%20Sing%20Felix%20Mendelssohn%20and%20Charles%20Wesley%20bass%20cover" target="_blank" rel="noopener">Bass</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Hark%20The%20Herald%20Angels%20Sing%20Felix%20Mendelssohn%20and%20Charles%20Wesley%20guitar%20cover" target="_blank" rel="noopener">Guitar</a></div></details>
+      </div>
+      <div class="song">
+        <div class="song-top">
+          <div class="song-num">3</div>
+          <div class="song-title">O Holy Night (AT Arrangement 2025)</div>
+          <div class="meta-badges"><span class="badge">F#</span></div>
+        </div>
+        <div class="chips"><div class="chip lead"><span>Lead</span>Hannah</div><div class="chip"><span>Alto</span>Vivi</div><div class="chip"><span>Tenor</span>Tom</div><div class="chip"><span>Melody</span>Amy, Gio</div></div>
+        
+        <div class="actions">
+          <a class="btn chart" href="https://services.planningcenteronline.com/attachments/250305173" target="_blank" rel="noopener">Nash Chart (Hillsong ref)</a>
+          <a class="btn guide" href="https://services.planningcenteronline.com/attachments/248142743" target="_blank" rel="noopener">Guide</a>
+        </div>
+        <details class="refs"><summary>References <span class="chev" aria-hidden="true"></span></summary><div class="yt-grid"><a class="yt-chip" href="https://www.youtube.com/results?search_query=O%20Holy%20Night%20worship" target="_blank" rel="noopener">Full</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=O%20Holy%20Night%20drum%20cover" target="_blank" rel="noopener">Drums</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=O%20Holy%20Night%20keys%20piano%20cover" target="_blank" rel="noopener">Keys</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=O%20Holy%20Night%20bass%20cover" target="_blank" rel="noopener">Bass</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=O%20Holy%20Night%20guitar%20cover" target="_blank" rel="noopener">Guitar</a></div></details>
+      </div>
+      <div class="song">
+        <div class="song-top">
+          <div class="song-num">4</div>
+          <div class="song-title">Silent Night</div>
+          <div class="meta-badges"><span class="badge">G</span><span class="badge bpm">72</span></div>
+        </div>
+        <div class="chips"><div class="chip"><span>Soprano</span>Hannah</div><div class="chip"><span>Alto</span>Vivi</div><div class="chip"><span>Melody</span>Amy &amp; Gio</div></div>
+        <div class="note">ALL LEADING *Only when we go to parts* Tenor 1 - Tom</div>
+        <div class="actions">
+          <a class="btn chart" href="https://services.planningcenteronline.com/attachments/246028852" target="_blank" rel="noopener">Nash Chart</a>
+          <a class="btn guide" href="https://services.planningcenteronline.com/attachments/246647168" target="_blank" rel="noopener">Guide</a>
+        </div>
+        <details class="refs"><summary>References <span class="chev" aria-hidden="true"></span></summary><div class="yt-grid"><a class="yt-chip" href="https://www.youtube.com/results?search_query=Silent%20Night%20Highlands%20Worship%20worship" target="_blank" rel="noopener">Full</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Silent%20Night%20Highlands%20Worship%20drum%20cover" target="_blank" rel="noopener">Drums</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Silent%20Night%20Highlands%20Worship%20keys%20piano%20cover" target="_blank" rel="noopener">Keys</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Silent%20Night%20Highlands%20Worship%20bass%20cover" target="_blank" rel="noopener">Bass</a><a class="yt-chip" href="https://www.youtube.com/results?search_query=Silent%20Night%20Highlands%20Worship%20guitar%20cover" target="_blank" rel="noopener">Guitar</a></div></details>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">At the building</div>
+    <div class="split">
+      <div class="card">
+        <div class="kicker">Parking · gate</div>
+        <div class="code">02625#</div>
+        <div class="sub">1145 Lemoyne St<br>Load-in: side entrance on Glendale Blvd</div>
+        <a class="maps" href="https://maps.google.com/?q=1145+Lemoyne+St+Los+Angeles+CA+90026" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+      <div class="card">
+        <div class="kicker">Monitor Wi-Fi</div>
+        <div class="wifi-row">
+          <div class="kicker">Network</div>
+          <div class="wifi-val">monitor mix</div>
+        </div>
+        <div class="wifi-row">
+          <div class="kicker">Password</div>
+          <div class="wifi-val">12345678</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Monitors</div>
+    <div class="card app">
+      <p>Open MonitorMix → select <strong>Yamaha DM7</strong> → pick the mix that matches your pack.</p>
+      <div class="app-links">
+        <a href="https://apps.apple.com/us/app/monitormix-us/id647531065" target="_blank" rel="noopener">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=jp.co.yamaha.pa.monitormix" target="_blank" rel="noopener">Google Play</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <img src="https://storage1.snappages.site/B68JRB/assets/images/9818485_900x150_500.png" alt="">
+    <div>Generated from Planning Center · angelustemple.org</div>
+  </div>
+</div>
+</body>
+</html>
